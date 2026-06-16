@@ -1,7 +1,7 @@
 # Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction
 
 This repository contains the configuration profiles and implementation scripts utilized in our paper:
-*"Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction"* (Manuscript ID: TALLIP-26-0346).
+*"Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction"*.
 
 Due to data privacy regulations and strict institutional constraints governing the Myanmar Sign Language (MSL) conversational video corpus, the raw parallel dataset cannot be hosted publicly. However, this repository provides all foundational architecture properties, hyperparameters, and custom preprocessing frameworks required to facilitate the complete replication of our methodology.
 
