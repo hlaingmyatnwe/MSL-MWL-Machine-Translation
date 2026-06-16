@@ -1,5 +1,5 @@
 #!/bin/bash
-DATA=~/data/sample
+DATA=data/sample
 TRAIN=train
 TEST=test
 SRC=mwl
