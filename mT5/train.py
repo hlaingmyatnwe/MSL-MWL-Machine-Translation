@@ -36,4 +36,5 @@ model_args.num_return_sequences = 1
 model = T5Model("mt5", "google/mt5-base", args=model_args)
 
 # Train the model
-model.train_model(train_df, eval_data=eval_df)
+if __name__ == "__main__":
+    model.train_model(train_df, eval_data=eval_df)
