@@ -98,6 +98,24 @@ bash mbart/mwl-msl/preprocess-mwl-msl.sh
   bash mbart/mwl-msl/generate-mwl-msl.sh
 ````
 
+### Self-Training & Error Correction
+
+To run the log-likelihood confidence filtering for self-training:
+
+```bash
+python data/self_train_filter.py
+```
+
+
+To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
+
+```bash
+python data/add_noise.py data/msl-mwl/mwl.txt --delete_probability 0.1 > delete_noise.txt
+
+python data/add_noise.py data/msl-mwl/mwl.txt --permutation_range 3 > order_noise.txt
+```
+
+
 ## Additional Experimental Settings
 
 The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece).
