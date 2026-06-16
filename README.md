@@ -15,7 +15,7 @@ To support reproducibility, this repository provides:
 - Model configurations and hyperparameters
 - Data preprocessing procedures
 - Self-training and error-correction scripts
-- The MSL–MWL parallel corpus used in our experiments (3,136 sentence pairs), including the train, and test splits used in the study
+- The MSL–MWL parallel corpus (3,136 sentence pairs) used for model training and evaluation, including the train and test splits described in the paper
 
 Certain third-party resources, including the myPOS corpus, are not redistributed and should be obtained from their original sources.
 
@@ -28,8 +28,10 @@ configs/
 
 data/
 ├── msl-mwl/
-│   ├── msl.txt
-│   └── mwl.txt
+│   ├── msl.test
+│   ├── msl.train
+│   ├── mwl.test
+│   └── mwl.train
 ├── add_noise.py
 └── self_train_filter.py
 
@@ -94,8 +96,8 @@ bash mbart/msl-mwl/generate-msl-mwl.sh
 Text-to-Gloss (MWL -> MSL):
 ```
 bash mbart/mwl-msl/preprocess-mwl-msl.sh
-  bash mbart/mwl-msl/finetune-mwl-msl.sh
-  bash mbart/mwl-msl/generate-mwl-msl.sh
+bash mbart/mwl-msl/finetune-mwl-msl.sh
+bash mbart/mwl-msl/generate-mwl-msl.sh
 ````
 
 ### Self-Training & Error Correction
@@ -110,9 +112,9 @@ python data/self_train_filter.py
 To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
 
 ```bash
-python data/add_noise.py data/msl-mwl/mwl.txt --delete_probability 0.1 > delete_noise.txt
+python data/add_noise.py data/msl-mwl/mwl.train --delete_probability 0.1 > delete_noise.txt
 
-python data/add_noise.py data/msl-mwl/mwl.txt --permutation_range 3 > order_noise.txt
+python data/add_noise.py data/msl-mwl/mwl.train --permutation_range 3 > order_noise.txt
 ```
 
 
@@ -124,30 +126,32 @@ The segmentation procedures were implemented using existing Myanmar NLP tools an
 
 The primary machine translation training and evaluation pipeline used in the final experiments is provided in this repository.
 
+Some preprocessing utilities used during the initial exploratory experiments are not included because they depend on external Myanmar NLP toolkits.
+
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
 ## References
 
 ### mT5
-https://huggingface.co/google/mt5-base
+- https://huggingface.co/google/mt5-base
 
 ### mBART-50
-https://huggingface.co/facebook/mbart-large-50
+- https://huggingface.co/facebook/mbart-large-50
 
 ### fairseq
-https://github.com/facebookresearch/fairseq
+- https://github.com/facebookresearch/fairseq
 
 ### myPOS Corpus
-https://github.com/ye-kyaw-thu/myPOS
+- https://github.com/ye-kyaw-thu/myPOS
 
 ### Syllable Segmentation tool: sylbreak
-https://github.com/ye-kyaw-thu/sylbreak
+- https://github.com/ye-kyaw-thu/sylbreak
 
 ### Subword Neural Machine Translation: subword-nmt
-https://github.com/rsennrich/subword-nmt
+- https://github.com/rsennrich/subword-nmt
 
 ### SentencePiece library
-https://github.com/google/sentencepiece
+- https://github.com/google/sentencepiece
 
 ## Citation
 
@@ -157,7 +161,7 @@ If you use this repository, please cite:
 @misc{msl_mwl_translation,
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
   author={Authors},
-  note={Under review}
+  year={2026}
 }
 ```
 
