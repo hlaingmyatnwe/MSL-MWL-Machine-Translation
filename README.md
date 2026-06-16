@@ -1,24 +1,43 @@
 # Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction
 
-This repository contains the configuration profiles, dataset benchmarks, and implementation scripts utilized in our paper: 
-*"Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction"*.
+This repository contains the source code, training scripts, configuration files, and evaluation procedures used in the paper:
 
-While certain third-party components (such as the `myPOS` corpus) cannot be distributed due to external licensing boundaries, this repository provides our complete operational code pipeline alongside our primary anonymized translation benchmarks (`msl.txt` and `mwl.txt`) to ensure full structural reproducibility.
+**Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction**
+
+## Data Availability
+
+The original MSL–MWL corpus used in this study cannot be publicly released due to data collection and usage restrictions.
+
+To support reproducibility, we provide:
+
+- Training and evaluation scripts
+- Model configurations and hyperparameters
+- Data preprocessing procedures
+- Self-training and error-correction data generation scripts
+- A small anonymized sample dataset for demonstration purposes
+
+Researchers interested in the dataset may contact the authors.
 
 ## Repository Structure
 
-- `configs/`: Standardized YAML execution profiles containing hyperparameter variations matching Section 4.2.
-- `data/`: Core data assets directory containing architecture execution files:
-  - `data/msl-mwl/`: Anonymized primary evaluation translation data pairs (`msl.txt` and `mwl.txt`).
-  - `data/add_noise.py`: Automated text perturbation generator (Word Deletion / Word-Order Change) for Grammatical Error Correction (GEC) model data engineering.
-  - `data/self_train_filter.py`: Log-likelihood confidence-based selection algorithm to rank and filter synthetic self-training data outputs.
-- `mt5/`: Implementations for the mT5-based machine translation baseline, transfer learning configurations, and token evaluation loops.
-- `mbart/`: Structured fairseq execution modules partitioned into dedicated directional subdirectories:
-  - `mbart/msl-mwl/`: Execution scripts for Gloss-to-Text translation tasks.
-  - `mbart/mwl-msl/`: Execution scripts for Text-to-Gloss translation tasks.
+```text
+configs/
+├── mt5_config.yaml
+└── mbart_config.yaml
 
-## Requirements
+data/
+├── msl-mwl/
+│   ├── msl.txt
+│   └── mwl.txt
+├── add_noise.py
+└── self_train_filter.py
 
-To initialize the environment framework, setup your execution pipeline via:
-```bash
-pip install -r requirements.txt
+mt5/
+├── train.py
+├── eval.py
+└── prep_data.py
+
+mbart/
+├── preprocess-msl-mwl.sh
+├── finetune-msl-mwl.sh
+└── generate-mwl-msl.sh
