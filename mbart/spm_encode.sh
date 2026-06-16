@@ -2,7 +2,7 @@
 
 #hlaing 23/10/2024
 
-MODEL= ./sentencepiece-model/mypos-senPiece.model
+MODEL=./sentencepiece-model/mypos-senPiece.model
 
 spm_encode --model=${MODEL} < ./data/train.mwl >./data/spm_data/train.spm.mwl
 spm_encode --model=${MODEL} < ./data/train.msl >./data/spm_data/train.spm.msl
