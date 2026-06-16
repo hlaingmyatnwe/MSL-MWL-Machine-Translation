@@ -130,11 +130,12 @@ The primary machine translation training and evaluation pipeline used in the fin
 
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
+
 ## Acknowledgements
 
-The authors would like to thank the participating schools, sign language users, and data collection team members who contributed to the development of the MSL–MWL corpus.
+The authors would like to thank the participating schools, deaf communities, sign language users, and data collection team members who contributed to the development of the MSL–MWL corpus.
 
-We also acknowledge the guidance of Dr. Ye Kyaw Thu during corpus development.
+We are also grateful to Dr. Ye Kyaw Thu for his guidance and support throughout the corpus development process.
 
 ## References
 
@@ -155,7 +156,7 @@ If you use this repository, please cite:
 @misc{msl_mwl_translation,
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
   author={Hlaing Myat Nwe and Kiyoaki Shirai and Natthawut Kertkeidkachorn and Ye Kyaw Thu and Thanaruk Theeramunkong and Thepchai Supnithi},
-  year={2026}
+  note={Under review}
 }
 ```
 
