@@ -99,7 +99,7 @@ python mt5/eval.py
 > Users may train their own SentencePiece model or obtain the required resources from the referenced sources.
 
 ```bash
-bash spm_encode.sh
+bash mbart/spm_encode.sh
 ```
 
 2. Preprocess data:
