@@ -8,6 +8,7 @@ This repository contains the source code, training scripts, configuration files,
 
 Due to data collection and usage restrictions, some resources used in this study cannot be publicly redistributed.
 
+The MSL–MWL parallel corpus collected for this study is included in this repository. However, several third-party resources used during preprocessing and transfer learning experiments cannot be redistributed.
 
 To support reproducibility, this repository provides:
 
@@ -49,7 +50,7 @@ mbart/
 ├── mwl-msl/
 │   ├── preprocess-mwl-msl.sh
 │   ├── finetune-mwl-msl.sh
-└── └── generate-mwl-msl.sh
+│   └── generate-mwl-msl.sh
 ```
 
 
@@ -160,7 +161,7 @@ If you use this repository, please cite:
 ```bibtex
 @misc{msl_mwl_translation,
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
-  author={Authors},
+  author={Hlaing Myat Nwe, Kiyoaki Shirai, Natthawut Kertkeidkachorn, Ye Kyaw Thu, Thanaruk Theeramunkong, Thepchai Supnithi},
   year={2026}
 }
 ```
