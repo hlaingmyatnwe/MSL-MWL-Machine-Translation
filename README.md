@@ -51,6 +51,7 @@ mbart/
 │   ├── preprocess-mwl-msl.sh
 │   ├── finetune-mwl-msl.sh
 │   └── generate-mwl-msl.sh
+└── spm_encode.sh
 ```
 
 
