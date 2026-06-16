@@ -1,40 +1,27 @@
-import logging
-import pandas as pd
-from simpletransformers.t5 import T5Model, T5Args
+#!/bin/bash
+PRETRAIN=~/mbart_exp/mbart50.pretrained
+langs=ar_AR,cs_CZ,de_DE,en_XX,es_XX,et_EE,fi_FI,fr_XX,gu_IN,hi_IN,it_IT,ja_XX,kk_KZ,ko_KR,lt_LT,lv_LV,my_MM,ne_NP,nl_XX,ro_RO,ru_RU,si_LK,tr_TR,vi_VN,zh_CN,af_ZA,az_AZ,bn_IN,fa_IR,he_IL,hr_HR,id_ID,ka_GE,km_KH,mk_MK,ml_IN,mn_MN,mr_IN,pl_PL,ps_AF,pt_XX,sv_SE,sw_KE,ta_IN,te_IN,th_TH,tl_XX,uk_UA,ur_PK,xh_ZA,gl_ES,sl_SI
+SRC=msl
+TGT=mwl
+DATADIR=~/mbart_exp/data_preprocessed/msl-mwl
+SAVEDIR=~/mbart_exp/checkpoints/msl-mwl-checkpoint
 
-logging.basicConfig(level=logging.INFO)
-transformers_logger = logging.getLogger("transformers")
-transformers_logger.setLevel(logging.WARNING)
-
-train_df = pd.read_csv("data/train.tsv", sep="\t").astype(str)
-eval_df = pd.read_csv("data/eval.tsv", sep="\t").astype(str)
-
-model_args = T5Args()
-model_args.max_seq_length = 512  
-model_args.train_batch_size = 20
-model_args.eval_batch_size = 20
-model_args.num_train_epochs = 1500
-
-model_args.evaluate_during_training = True
-model_args.evaluate_during_training_steps = 2000  
-model_args.use_early_stopping = True
-model_args.early_stopping_patience = 30           
-model_args.early_stopping_min_delta = 0.001      
-model_args.early_stopping_metric = "eval_loss"
-
-model_args.use_multiprocessing = False
-model_args.fp16 = False
-model_args.save_steps = -1
-model_args.save_eval_checkpoints = False
-model_args.no_cache = True
-model_args.reprocess_input_data = True
-model_args.overwrite_output_dir = True
-model_args.preprocess_inputs = False
-model_args.num_return_sequences = 1
-
-# Model Loading (google/mt5-base)
-model = T5Model("mt5", "google/mt5-base", args=model_args)
-
-# Train the model
-if __name__ == "__main__":
-    model.train_model(train_df, eval_data=eval_df)
+fairseq-train --fp16 ${DATADIR} \
+  --encoder-normalize-before --decoder-normalize-before \
+  --arch mbart_large --layernorm-embedding \
+  --task translation_from_pretrained_bart \
+  --source-lang ${SRC} --target-lang ${TGT} \
+  --criterion label_smoothed_cross_entropy --label-smoothing 0.2 \
+  --dataset-impl mmap \
+  --optimizer adam --adam-eps 1e-06 --adam-betas '(0.9, 0.98)' \
+  --lr-scheduler polynomial_decay --lr 3e-05 --warmup-updates 2500 \
+  --dropout 0.3 --attention-dropout 0.1 --weight-decay 0.0 \
+  --max-tokens 512 --update-freq 1 \
+  --save-interval 1 --save-interval-updates 5000 --keep-interval-updates 10 --no-epoch-checkpoints \
+  --seed 222 --log-format simple --log-interval 2 \
+  --restore-file $PRETRAIN/model.pt \
+  --reset-optimizer --reset-meters --reset-dataloader --reset-lr-scheduler \
+  --langs $langs \
+  --ddp-backend no_c10d \
+  --save-dir ${SAVEDIR} \
+  --max-epoch 100
