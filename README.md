@@ -85,8 +85,11 @@ bash mbart/generate-mwl-msl.sh
 If you use this repository, please cite:
 
 @misc{msl_mwl_translation,
+
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
+  
   author={Authors},
+  
   note={Under review}
 }
 
