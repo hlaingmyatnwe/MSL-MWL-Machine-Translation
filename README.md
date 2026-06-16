@@ -45,40 +45,54 @@ mbart/
 ```
 
 
-## Repository Structure
+## Requirements
 
 Install dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
 ## Reproducing the Experiments
 ### mT5
 
 Prepare data:
 
+```bash
 python mt5/prep_data.py
+```
 
 Train:
 
+```bash
 python mt5/train.py
+```
 
 Evaluate:
 
+```bash
 python mt5/eval.py
+```
 
 ### mBART-50
 
 Preprocess data:
 
+```
 bash mbart/preprocess-msl-mwl.sh
+````
 
 Fine-tune:
 
+```
 bash mbart/finetune-msl-mwl.sh
+```
 
 Generate translations:
 
+```
 bash mbart/generate-mwl-msl.sh
+```
 
 ## Citation
 
