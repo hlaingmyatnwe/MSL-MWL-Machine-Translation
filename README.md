@@ -84,23 +84,19 @@ python mt5/eval.py
 
 ### mBART-50
 
-Preprocess data:
-
+Gloss-to-Text (MSL -> MWL):
 ```
-bash mbart/preprocess-msl-mwl.sh
+bash mbart/msl-mwl/preprocess-msl-mwl.sh
+bash mbart/msl-mwl/finetune-msl-mwl.sh
+bash mbart/msl-mwl/generate-msl-mwl.sh
 ````
 
-Fine-tune:
-
+Text-to-Gloss (MWL -> MSL):
 ```
-bash mbart/finetune-msl-mwl.sh
-```
-
-Generate translations:
-
-```
-bash mbart/generate-msl-mwl.sh
-```
+bash mbart/mwl-msl/preprocess-mwl-msl.sh
+  bash mbart/mwl-msl/finetune-mwl-msl.sh
+  bash mbart/mwl-msl/generate-mwl-msl.sh
+````
 
 ## Citation
 
