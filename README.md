@@ -112,9 +112,9 @@ python data/self_train_filter.py
 To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
 
 ```bash
-python data/add_noise.py data/msl-mwl/mwl.train --delete_probability 0.1 > delete_noise.txt
+python data/add_noise.py data/msl-mwl/train.mwl --delete_probability 0.1 > delete_noise.txt
 
-python data/add_noise.py data/msl-mwl/mwl.train --permutation_range 3 > order_noise.txt
+python data/add_noise.py data/msl-mwl/train.mwl --permutation_range 3 > order_noise.txt
 ```
 
 
