@@ -28,10 +28,10 @@ configs/
 
 data/
 ├── msl-mwl/
-│   ├── msl.test
-│   ├── msl.train
-│   ├── mwl.test
-│   └── mwl.train
+│   ├── test.msl
+│   ├── test.mwl
+│   ├── train.msl
+│   └── train.mwl
 ├── add_noise.py
 └── self_train_filter.py
 
