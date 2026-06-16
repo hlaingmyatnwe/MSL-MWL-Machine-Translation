@@ -16,7 +16,7 @@ To support reproducibility, this repository provides:
 - Data preprocessing procedures
 - Error-correction data generation scripts
 - A representative sample of the MSL–MWL corpus (300 sentence pairs) is provided for demonstration and reproducibility purposes
-- The complete corpus used in the paper contains 3,136 sentence pairs and is not fully redistributed through this repository
+- The full MSL–MWL corpus used in the study contains 3,136 sentence pairs and is not publicly redistributed due to data usage restrictions.
 
 
 Certain third-party resources, including the myPOS corpus, are not redistributed and should be obtained from their original sources.
@@ -80,7 +80,7 @@ python mt5/eval.py
 
 Transfer Learning Model: Fine-tuning initialized from the ASL-English parent checkpoint:
 
-(The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository)
+> The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository.
 
 ```bash
 python mt5/transfer_train.py
@@ -92,6 +92,10 @@ python mt5/eval.py
 #### Gloss-to-Text (MSL -> MWL):
 
 1. Apply SentencePiece segmentation:
+   
+> The SentencePiece model used in the experiments was trained on the myPOS corpus and is not redistributed in this repository.
+>
+> Users may train their own SentencePiece model or obtain the required resources from the referenced sources.
 
 ```bash
 bash spm_encode.sh
@@ -161,6 +165,10 @@ The primary machine translation training and evaluation pipeline used in the fin
 
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
+The shell scripts contain example local paths used during the experiments.
+
+Users may need to modify the paths according to their local environment.
+
 
 ## Acknowledgements
 
@@ -187,6 +195,7 @@ If you use this repository, please cite:
 @misc{msl_mwl_translation,
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
   author={Hlaing Myat Nwe and Kiyoaki Shirai and Natthawut Kertkeidkachorn and Ye Kyaw Thu and Thanaruk Theeramunkong and Thepchai Supnithi},
+  year={2026},
   note={Under review}
 }
 ```
