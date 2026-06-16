@@ -24,4 +24,4 @@ fairseq-train --fp16 ${DATADIR} \
   --langs $langs \
   --ddp-backend no_c10d \
   --save-dir ${SAVEDIR} \
-  --max-epoch 100
+  --max-epoch 500
