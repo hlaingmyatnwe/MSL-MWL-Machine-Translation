@@ -114,12 +114,31 @@ bash mbart/msl-mwl/generate-msl-mwl.sh
 ```
 
 
-Text-to-Gloss (MWL -> MSL):
+#### Text-to-Gloss (MWL -> MSL):
+1. Apply SentencePiece segmentation:
+
+```bash
+bash spm_encode.sh
 ```
+
+2. Preprocess data:
+
+```bash
 bash mbart/mwl-msl/preprocess-mwl-msl.sh
+```
+
+3. Fine-tune:
+
+```bash
 bash mbart/mwl-msl/finetune-mwl-msl.sh
+```
+
+4. Generate translations:
+
+```bash
 bash mbart/mwl-msl/generate-mwl-msl.sh
-````
+```
+
 
 ### To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
 
