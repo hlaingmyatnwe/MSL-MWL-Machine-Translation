@@ -8,7 +8,6 @@ This repository contains the source code, training scripts, configuration files,
 
 Due to data collection and usage restrictions, some resources used in this study cannot be publicly redistributed.
 
-The MSL–MWL parallel corpus collected for this study is included in this repository. However, several third-party resources used during preprocessing and transfer learning experiments cannot be redistributed.
 
 To support reproducibility, this repository provides:
 
