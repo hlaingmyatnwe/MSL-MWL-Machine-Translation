@@ -126,8 +126,6 @@ The segmentation procedures are implemented using existing Myanmar NLP tools and
 
 The primary machine translation training and evaluation pipeline used in the final experiments is provided in this repository.
 
-Some preprocessing utilities used during the initial exploratory experiments are not included because they depend on external Myanmar NLP toolkits.
-
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
 ## References
