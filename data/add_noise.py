@@ -1,3 +1,9 @@
+# Generating Deletion Noise Parallel Assets...
+# python add_noise.py data/mypos.txt --delete_probability 0.1 > data/delete.noisy
+
+# Generating Word-Order Perturbation Parallel Assets...
+# python add_noise.py data/mypos.txt --permutation_range 3 > data/wordOrder.noisy
+
 import argparse
 import random
 
@@ -49,3 +55,6 @@ if __name__ == "__main__":
     # Seed fixed to enforce absolute replication consistency
     random.seed(222)
     main()
+
+
+
