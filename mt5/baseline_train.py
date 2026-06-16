@@ -16,7 +16,7 @@ model_args = T5Args()
 model_args.max_seq_length = 512  
 model_args.train_batch_size = 20
 model_args.eval_batch_size = 20
-model_args.num_train_epochs = 1500
+model_args.num_train_epochs = 500
 
 model_args.evaluate_during_training = True
 model_args.evaluate_during_training_steps = 2000  
