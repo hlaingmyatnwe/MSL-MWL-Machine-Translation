@@ -1,7 +1,7 @@
 # Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction
 
 This repository contains the configuration profiles, dataset benchmarks, and implementation scripts utilized in our paper: 
-*"Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction"* (Manuscript ID: TALLIP-26-0346).
+*"Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction"*.
 
 While certain third-party components (such as the `myPOS` corpus) cannot be distributed due to external licensing boundaries, this repository provides our complete operational code pipeline alongside our primary anonymized translation benchmarks (`msl.txt` and `mwl.txt`) to ensure full structural reproducibility.
 
