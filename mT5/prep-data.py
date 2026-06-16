@@ -34,6 +34,10 @@ def prepare_translation_datasets(data_path):
 
     return train_df, eval_df
 
-train_df, eval_df = prepare_translation_datasets("data/my-msl")
-train_df.to_csv("data/train.tsv", sep="\t", index=False)
-eval_df.to_csv("data/eval.tsv", sep="\t", index=False)
+if __name__ == "__main__":
+    os.makedirs("data/my-msl", exist_ok=True)
+    
+    train_df, eval_df = prepare_translation_datasets("data/my-msl")
+    train_df.to_csv("data/train.tsv", sep="\t", index=False)
+    eval_df.to_csv("data/eval.tsv", sep="\t", index=False)
+    print("Data preparation completed successfully.")
