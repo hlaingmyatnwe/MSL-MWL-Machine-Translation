@@ -1,5 +1,5 @@
 #!/bin/bash
-DATA=~/mbart_exp/data/msl-mwl
+DATA=~/data/sample
 TRAIN=train
 TEST=test
 SRC=msl
