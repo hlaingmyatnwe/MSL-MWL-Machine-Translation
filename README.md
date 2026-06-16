@@ -14,7 +14,7 @@ To support reproducibility, this repository provides:
 - Training and evaluation scripts
 - Model configurations and hyperparameters
 - Data preprocessing procedures
-- Self-training and error-correction scripts
+- Error-correction data generation scripts
 - A representative sample of the MSL–MWL corpus (300 sentence pairs) is provided for demonstration and reproducibility purposes
 - The complete corpus used in the paper contains 3,136 sentence pairs and is not fully redistributed through this repository
 
@@ -34,8 +34,7 @@ data/
 │   ├── test.mwl
 │   ├── train.msl
 │   └── train.mwl
-├── add_noise.py
-└── self_train_filter.py
+└── add_noise.py
 
 mt5/
 ├── baseline_train.py
@@ -102,16 +101,7 @@ bash mbart/mwl-msl/finetune-mwl-msl.sh
 bash mbart/mwl-msl/generate-mwl-msl.sh
 ````
 
-### Self-Training & Error Correction
-
-To run the log-likelihood confidence filtering for self-training:
-
-```bash
-python data/self_train_filter.py
-```
-
-
-To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
+### To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
 
 ```bash
 python data/add_noise.py data/sample/train.mwl --delete_probability 0.1 > delete_noise.txt
