@@ -34,14 +34,20 @@ data/
 └── self_train_filter.py
 
 mt5/
-├── train.py
+├── baseline_train.py
 ├── eval.py
-└── prep_data.py
+├── prep_data.py
+└── transfer_train.py
 
 mbart/
-├── preprocess-msl-mwl.sh
-├── finetune-msl-mwl.sh
-└── generate-mwl-msl.sh
+├── msl-mwl/
+│   ├── preprocess-msl-mwl.sh
+│   ├── finetune-msl-mwl.sh
+│   └── generate-msl-mwl.sh
+├── mwl-msl/
+│   ├── preprocess-mwl-msl.sh
+│   ├── finetune-mwl-msl.sh
+└── └── generate-mwl-msl.sh
 ```
 
 
