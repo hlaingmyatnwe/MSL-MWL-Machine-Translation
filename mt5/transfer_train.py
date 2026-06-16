@@ -6,9 +6,11 @@ logging.basicConfig(level=logging.INFO)
 transformers_logger = logging.getLogger("transformers")
 transformers_logger.setLevel(logging.WARNING)
 
-# Load prepared datasets
 train_df = pd.read_csv("data/train.tsv", sep="\t").astype(str)
 eval_df = pd.read_csv("data/eval.tsv", sep="\t").astype(str)
+
+train_df["prefix"] = ""
+eval_df["prefix"] = ""
 
 model_args = T5Args()
 model_args.max_seq_length = 512                
