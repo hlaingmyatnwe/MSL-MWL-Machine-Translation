@@ -68,15 +68,17 @@ Prepare data:
 python mt5/prep_data.py
 ```
 
-Train:
+Baseline Model: Fine-tuning directly from google/mt5-base:
 
 ```bash
-python mt5/train.py
+python mt5/baseline_train.py
+python mt5/eval.py
 ```
 
-Evaluate:
+Transfer Learning Model: Fine-tuning initialized from the ASL-English parent checkpoint:
 
 ```bash
+python mt5/transfer_train.py
 python mt5/eval.py
 ```
 
@@ -97,7 +99,7 @@ bash mbart/finetune-msl-mwl.sh
 Generate translations:
 
 ```
-bash mbart/generate-mwl-msl.sh
+bash mbart/generate-msl-mwl.sh
 ```
 
 ## Citation
