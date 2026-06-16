@@ -123,7 +123,7 @@ python data/add_noise.py data/msl-mwl/mwl.train --permutation_range 3 > order_no
 
 The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece).
 
-The segmentation procedures were implemented using existing Myanmar NLP tools and preprocessing scripts available during the project period.
+The segmentation procedures are implemented using existing Myanmar NLP tools and preprocessing scripts available during the project period.
 
 The primary machine translation training and evaluation pipeline used in the final experiments is provided in this repository.
 
