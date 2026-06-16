@@ -1,17 +1,24 @@
-model_name: mbart50
+# mBART-50 Model Training Configurations 
+model_architecture: "mbart_large"
+task: "translation_from_pretrained_bart"
 
-architecture: mbart_large
+hyperparameters:
+  max_tokens: 512              
+  update_freq: 1               
+  optimizer: "adam"
+  adam_betas: "(0.9, 0.98)"
+  adam_eps: 1e-06
+  
+lr_scheduler:
+  type: "polynomial_decay"
+  learning_rate: 0.00003       
+  warmup_updates: 2500
+  
+regularization:
+  dropout: 0.3
+  attention_dropout: 0.1
+  label_smoothing: 0.2
 
-learning_rate: 3e-5
-
-batch_size: 512
-
-dropout: 0.3
-
-attention_dropout: 0.1
-
-label_smoothing: 0.2
-
-beam_size: 5
-
-seed: 222
+early_stopping:
+  patience: 30
+  min_delta: 0.001
