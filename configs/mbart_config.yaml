@@ -1,1 +1,19 @@
+model_name: mbart50
 
+architecture: mbart_large
+
+learning_rate: 3e-5
+
+batch_size: 512
+
+dropout: 0.3
+
+attention_dropout: 0.1
+
+label_smoothing: 0.2
+
+beam_size: 5
+
+max_epoch: 100
+
+seed: 222
