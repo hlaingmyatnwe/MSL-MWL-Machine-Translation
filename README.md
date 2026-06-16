@@ -154,7 +154,7 @@ If you use this repository, please cite:
 ```bibtex
 @misc{msl_mwl_translation,
   title={Enhancing Myanmar Sign Language Translation Through Transfer Learning, Self-Training, and Error Correction},
-  author={Hlaing Myat Nwe, Kiyoaki Shirai, Natthawut Kertkeidkachorn, Ye Kyaw Thu, Thanaruk Theeramunkong, Thepchai Supnithi},
+  author={Hlaing Myat Nwe and Kiyoaki Shirai and Natthawut Kertkeidkachorn and Ye Kyaw Thu and Thanaruk Theeramunkong and Thepchai Supnithi},
   year={2026}
 }
 ```
