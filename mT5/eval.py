@@ -20,16 +20,16 @@ eval_df = pd.read_csv("data/eval.tsv", sep="\t").astype(str)
 msl_truth = [eval_df.loc[eval_df["prefix"] == "Translate myanmar text to myanmar sign language"]["target_text"].tolist()]
 to_msl = eval_df.loc[eval_df["prefix"] == "Translate myanmar text to myanmar sign language"]["input_text"].tolist()
 
-my_truth = [eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["target_text"].tolist()]
-to_my = eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["input_text"].tolist()
+mwl_truth = [eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["target_text"].tolist()]
+to_mwl = eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["input_text"].tolist()
 
 # Predict Direction 1: MWL -> MSL
 msl_preds = model.predict(to_msl)
-my_msl_bleu = sacrebleu.corpus_bleu(msl_preds, msl_truth)
+mwl_msl_bleu = sacrebleu.corpus_bleu(msl_preds, msl_truth)
 print("--------------------------")
 print("Myanmar Text to Myanmar Sign Language BLEU: ", my_msl_bleu.score)
 
 # Predict Direction 2: MSL -> MWL
-my_preds = model.predict(to_my)
-msl_my_bleu = sacrebleu.corpus_bleu(my_preds, my_truth)
-print("Myanmar Sign Language to Myanmar Text BLEU: ", msl_my_bleu.score)
+mwl_preds = model.predict(to_mwl)
+msl_mwl_bleu = sacrebleu.corpus_bleu(mwl_preds, mwl_truth)
+print("Myanmar Sign Language to Myanmar Text BLEU: ", msl_mwl_bleu.score)
