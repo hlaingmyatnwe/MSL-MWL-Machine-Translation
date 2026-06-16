@@ -9,8 +9,8 @@ Due to data privacy regulations and strict institutional constraints governing t
 
 - `mt5/`: Implementations for the mT5-based machine translation and error correction networks.
 - `mbart/`: Shell execution structures for the fairseq mBART-50 frameworks.
-- `configs/`: Standardized YAML execution properties matching the Section 4.2 specifications.
-- `data/`: Abstract summaries and sample data formatting guidelines.
+- `configs/`: Standardized YAML execution properties.
+- `data/`: Dataset description.
 
 ## Requirements
 
