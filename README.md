@@ -126,6 +126,29 @@ The primary machine translation training and evaluation pipeline used in the fin
 
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
+## References
+
+### mT5
+https://huggingface.co/google/mt5-base
+
+### mBART-50
+https://huggingface.co/facebook/mbart-large-50
+
+### fairseq
+https://github.com/facebookresearch/fairseq
+
+### myPOS Corpus
+https://github.com/ye-kyaw-thu/myPOS
+
+### Syllable Segmentation tool: sylbreak
+https://github.com/ye-kyaw-thu/sylbreak
+
+### Subword Neural Machine Translation: subword-nmt
+https://github.com/rsennrich/subword-nmt
+
+### SentencePiece library
+https://github.com/google/sentencepiece
+
 ## Citation
 
 If you use this repository, please cite:
