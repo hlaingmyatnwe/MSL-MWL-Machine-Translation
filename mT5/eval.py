@@ -17,11 +17,11 @@ model = T5Model("mt5", "outputs", args=model_args)
 
 eval_df = pd.read_csv("data/eval.tsv", sep="\t").astype(str)
 
-msl_truth = [eval_df.loc[eval_df["prefix"] == "translate myanmar text to myanmar sign language"]["target_text"].tolist()]
-to_msl = eval_df.loc[eval_df["prefix"] == "translate myanmar text to myanmar sign language"]["input_text"].tolist()
+msl_truth = [eval_df.loc[eval_df["prefix"] == "Translate myanmar text to myanmar sign language"]["target_text"].tolist()]
+to_msl = eval_df.loc[eval_df["prefix"] == "Translate myanmar text to myanmar sign language"]["input_text"].tolist()
 
-my_truth = [eval_df.loc[eval_df["prefix"] == "translate myanmar sign language to myanmar text"]["target_text"].tolist()]
-to_my = eval_df.loc[eval_df["prefix"] == "translate myanmar sign language to myanmar text"]["input_text"].tolist()
+my_truth = [eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["target_text"].tolist()]
+to_my = eval_df.loc[eval_df["prefix"] == "Translate myanmar sign language to myanmar text"]["input_text"].tolist()
 
 # Predict Direction 1: MWL -> MSL
 msl_preds = model.predict(to_msl)
