@@ -132,27 +132,15 @@ Researchers can reproduce the reported results using the provided corpus, traini
 
 ## References
 
-### mT5
-- https://huggingface.co/google/mt5-base
+- mT5: https://huggingface.co/google/mt5-base
+- mBART-50: https://huggingface.co/facebook/mbart-large-50
+- fairseq: https://github.com/facebookresearch/fairseq
+- myPOS Corpus: https://github.com/ye-kyaw-thu/myPOS
+- sylbreak: https://github.com/ye-kyaw-thu/sylbreak
+- subword-nmt: https://github.com/rsennrich/subword-nmt
+- SentencePiece: https://github.com/google/sentencepiece
 
-### mBART-50
-- https://huggingface.co/facebook/mbart-large-50
-
-### fairseq
-- https://github.com/facebookresearch/fairseq
-
-### myPOS Corpus
-- https://github.com/ye-kyaw-thu/myPOS
-
-### Syllable Segmentation tool: sylbreak
-- https://github.com/ye-kyaw-thu/sylbreak
-
-### Subword Neural Machine Translation: subword-nmt
-- https://github.com/rsennrich/subword-nmt
-
-### SentencePiece library
-- https://github.com/google/sentencepiece
-
+  
 ## Citation
 
 If you use this repository, please cite:
