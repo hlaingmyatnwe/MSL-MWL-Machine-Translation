@@ -130,6 +130,12 @@ The primary machine translation training and evaluation pipeline used in the fin
 
 Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
 
+## Acknowledgements
+
+The authors would like to thank the participating schools, sign language users, and data collection team members who contributed to the development of the MSL–MWL corpus.
+
+We also acknowledge the guidance of Dr. Ye Kyaw Thu during corpus development.
+
 ## References
 
 - mT5: https://huggingface.co/google/mt5-base
