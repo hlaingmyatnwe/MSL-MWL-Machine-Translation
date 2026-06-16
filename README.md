@@ -89,9 +89,29 @@ python mt5/eval.py
 
 Gloss-to-Text (MSL -> MWL):
 ```
+1. Apply SentencePiece segmentation:
+
+```bash
+bash spm_encode.sh
+```
+
+2. Preprocess data:
+
+```bash
 bash mbart/msl-mwl/preprocess-msl-mwl.sh
+```
+
+3. Fine-tune:
+
+```bash
 bash mbart/msl-mwl/finetune-msl-mwl.sh
+```
+
+4. Generate translations:
+
+```bash
 bash mbart/msl-mwl/generate-msl-mwl.sh
+```
 ````
 
 Text-to-Gloss (MWL -> MSL):
