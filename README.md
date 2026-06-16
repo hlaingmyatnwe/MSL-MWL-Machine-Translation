@@ -88,7 +88,7 @@ python mt5/eval.py
 ### mBART-50
 
 Gloss-to-Text (MSL -> MWL):
-````
+
 1. Apply SentencePiece segmentation:
 
 ```bash
@@ -112,7 +112,7 @@ bash mbart/msl-mwl/finetune-msl-mwl.sh
 ```bash
 bash mbart/msl-mwl/generate-msl-mwl.sh
 ```
-````
+
 
 Text-to-Gloss (MWL -> MSL):
 ```
