@@ -4,3 +4,5 @@ simpletransformers
 pandas
 sacrebleu
 sentencepiece
+fairseq
+numpy
