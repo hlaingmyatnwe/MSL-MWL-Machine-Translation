@@ -155,8 +155,6 @@ If you use this repository, please cite:
 
 ## License
 
-This repository is released for academic and research purposes only.
+This repository is provided for academic and research purposes.
 
-The MSL–MWL dataset is provided solely for research and educational use.
-
-Commercial use is prohibited without permission from the authors.
+For commercial use of the dataset, please contact the authors.
