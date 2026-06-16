@@ -1,13 +1,21 @@
-model_name: google/mt5-base
+# mT5-Base Model Training Configurations
+model_type: "mt5"
+model_name: "google/mt5-base"
 
-max_seq_length: 96
-train_batch_size: 20
-eval_batch_size: 20
+hyperparameters:
+  max_seq_length: 512
+  train_batch_size: 20
+  eval_batch_size: 20
+  learning_rate: 0.0001        
+  optimizer: "Adam"
+  dropout_rate: 0.1
+  
+early_stopping:
+  patience: 30
+  min_delta: 0.001
+  monitor: "eval_loss"
 
-num_train_epochs: 1500
-
-learning_rate: 3e-5
-
-num_beams: 10
-
-seed: 222
+training_options:
+  overwrite_output_dir: true
+  reprocess_input_data: true
+  fp16: false
