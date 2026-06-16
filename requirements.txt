@@ -1,8 +1,7 @@
-torch
-transformers
-simpletransformers
-pandas
-sacrebleu
-sentencepiece
-fairseq
-numpy
+simpletransformers==0.64.0
+transformers==4.30.0
+fairseq==0.12.2
+sacrebleu==2.3.1
+pandas==1.5.3
+numpy==1.23.5
+sentencepiece==0.1.99
