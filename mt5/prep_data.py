@@ -12,8 +12,8 @@ def prepare_translation_datasets(data_path):
 
     data = []
     for msl, mwl in zip(myanmar_sl, myanmar_text):
-        data.append(["translate myanmar sign language to myanmar text", msl, mwl])
-        data.append(["translate myanmar text to myanmar sign language", mwl, msl])
+        data.append(["Translate myanmar sign language to myanmar text", msl, mwl])
+        data.append(["Translate myanmar text to myanmar sign language", mwl, msl])
 
     train_df = pd.DataFrame(data, columns=["prefix", "input_text", "target_text"])
 
