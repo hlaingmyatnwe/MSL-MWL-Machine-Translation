@@ -80,7 +80,7 @@ python mt5/eval.py
 
 Transfer Learning Model: Fine-tuning initialized from the ASL-English parent checkpoint:
 
-The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository.
+(The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository)
 
 ```bash
 python mt5/transfer_train.py
