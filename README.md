@@ -6,17 +6,18 @@ This repository contains the source code, training scripts, configuration files,
 
 ## Data Availability
 
-The original MSL–MWL corpus used in this study cannot be publicly released due to data collection and usage restrictions.
+Due to data collection and usage restrictions, some resources used in this study cannot be publicly redistributed.
 
-To support reproducibility, we provide:
+
+To support reproducibility, this repository provides:
 
 - Training and evaluation scripts
 - Model configurations and hyperparameters
 - Data preprocessing procedures
-- Self-training and error-correction data generation scripts
-- A small anonymized sample dataset for demonstration purposes
+- Self-training and error-correction scripts
+- The MSL–MWL parallel corpus used in our experiments (3,136 sentence pairs)
 
-Researchers interested in the dataset may contact the authors.
+Certain third-party resources, including the myPOS corpus, are not redistributed and should be obtained from their original sources.
 
 ## Repository Structure
 
