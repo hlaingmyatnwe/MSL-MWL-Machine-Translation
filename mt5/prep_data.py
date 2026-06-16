@@ -35,9 +35,9 @@ def prepare_translation_datasets(data_path):
     return train_df, eval_df
 
 if __name__ == "__main__":
-    os.makedirs("data/mwl-msl", exist_ok=True)
+    os.makedirs("data/sample", exist_ok=True)
     
-    train_df, eval_df = prepare_translation_datasets("data/mwl-msl")
+    train_df, eval_df = prepare_translation_datasets("data/sample")
     train_df.to_csv("data/train.tsv", sep="\t", index=False)
     eval_df.to_csv("data/eval.tsv", sep="\t", index=False)
     print("Data preparation completed successfully.")
