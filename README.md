@@ -15,7 +15,9 @@ To support reproducibility, this repository provides:
 - Model configurations and hyperparameters
 - Data preprocessing procedures
 - Self-training and error-correction scripts
-- The MSL–MWL parallel corpus (3,136 sentence pairs) used for model training and evaluation, including the train and test splits described in the paper
+- A representative sample of the MSL–MWL corpus (300 sentence pairs) is provided for demonstration and reproducibility purposes
+- The complete corpus used in the paper contains 3,136 sentence pairs and is not fully redistributed through this repository
+
 
 Certain third-party resources, including the myPOS corpus, are not redistributed and should be obtained from their original sources.
 
@@ -27,7 +29,7 @@ configs/
 └── mbart_config.yaml
 
 data/
-├── msl-mwl/
+├── sample/
 │   ├── test.msl
 │   ├── test.mwl
 │   ├── train.msl
@@ -112,9 +114,9 @@ python data/self_train_filter.py
 To generate synthetic noisy data for the Grammatical Error Correction (GEC) module:
 
 ```bash
-python data/add_noise.py data/msl-mwl/train.mwl --delete_probability 0.1 > delete_noise.txt
+python data/add_noise.py data/sample/train.mwl --delete_probability 0.1 > delete_noise.txt
 
-python data/add_noise.py data/msl-mwl/train.mwl --permutation_range 3 > order_noise.txt
+python data/add_noise.py data/sample/train.mwl --permutation_range 3 > order_noise.txt
 ```
 
 
