@@ -15,7 +15,7 @@ To support reproducibility, this repository provides:
 - Model configurations and hyperparameters
 - Data preprocessing procedures
 - Self-training and error-correction scripts
-- - The MSL–MWL parallel corpus used in our experiments (3,136 sentence pairs), including the train, and test splits used in the study
+- The MSL–MWL parallel corpus used in our experiments (3,136 sentence pairs), including the train, and test splits used in the study
 
 Certain third-party resources, including the myPOS corpus, are not redistributed and should be obtained from their original sources.
 
