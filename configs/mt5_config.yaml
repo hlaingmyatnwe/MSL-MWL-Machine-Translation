@@ -1,1 +1,13 @@
+model_name: google/mt5-base
 
+max_seq_length: 96
+train_batch_size: 20
+eval_batch_size: 20
+
+num_train_epochs: 1500
+
+learning_rate: 3e-5
+
+num_beams: 10
+
+seed: 222
