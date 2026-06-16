@@ -1,7 +1,6 @@
 #!/bin/bash
 DATA=~/mbart_exp/data/msl-mwl
 TRAIN=train
-VALID=valid
 TEST=test
 SRC=msl
 TGT=mwl
@@ -14,7 +13,6 @@ fairseq-preprocess \
   --source-lang ${SRC} \
   --target-lang ${TGT} \
   --trainpref ${DATA}/${TRAIN}.spm \
-  --validpref ${DATA}/${VALID}.spm \
   --testpref ${DATA}/${TEST}.spm \
   --destdir ${DEST}/${NAME} \
   --thresholdtgt 0 \
