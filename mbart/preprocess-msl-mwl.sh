@@ -1,6 +1,5 @@
 #!/bin/bash
-
-DATA=~/mbart_exp/data/msl-mwl12k
+DATA=~/mbart_exp/data/msl-mwl
 TRAIN=train
 VALID=valid
 TEST=test
