@@ -98,6 +98,16 @@ bash mbart/mwl-msl/preprocess-mwl-msl.sh
   bash mbart/mwl-msl/generate-mwl-msl.sh
 ````
 
+## Additional Experimental Settings
+
+The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece).
+
+The segmentation procedures were implemented using existing Myanmar NLP tools and preprocessing scripts available during the project period.
+
+The primary machine translation training and evaluation pipeline used in the final experiments is provided in this repository.
+
+Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
+
 ## Citation
 
 If you use this repository, please cite:
@@ -113,3 +123,7 @@ If you use this repository, please cite:
 ## License
 
 This repository is released for academic and research purposes only.
+
+The MSL–MWL dataset is provided solely for research and educational use.
+
+Commercial use is prohibited without permission from the authors.
