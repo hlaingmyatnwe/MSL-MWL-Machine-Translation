@@ -36,11 +36,6 @@ data/
 │   └── train.mwl
 └── add_noise.py
 
-mt5/
-├── baseline_train.py
-├── eval.py
-├── prep_data.py
-└── transfer_train.py
 
 mbart/
 ├── msl-mwl/
@@ -52,6 +47,13 @@ mbart/
 │   ├── finetune-mwl-msl.sh
 │   └── generate-mwl-msl.sh
 └── spm_encode.sh
+
+
+mt5/
+├── baseline_train.py
+├── eval.py
+├── prep_data.py
+└── transfer_train.py
 ```
 
 
