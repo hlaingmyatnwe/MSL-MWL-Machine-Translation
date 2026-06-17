@@ -84,7 +84,10 @@ python mt5/eval.py
 Transfer Learning Model: Fine-tuning initialized from the ASL-English parent checkpoint:
 
 > The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository.
-
+>
+> The parent models were trained using the English–ASL Gloss Parallel Corpus 2012 (ASLG-PC12), which is publicly available at:
+> https://huggingface.co/datasets/aslg
+> 
 ```bash
 python mt5/transfer_train.py
 python mt5/eval.py
@@ -183,6 +186,7 @@ We are also grateful to Dr. Ye Kyaw Thu for his guidance and support throughout 
 
 - mT5: https://huggingface.co/google/mt5-base
 - mBART-50: https://huggingface.co/facebook/mbart-large-50
+- ASLG-PC12: https://huggingface.co/datasets/aslg
 - fairseq: https://github.com/facebookresearch/fairseq
 - myPOS Corpus: https://github.com/ye-kyaw-thu/myPOS
 - sylbreak: https://github.com/ye-kyaw-thu/sylbreak
