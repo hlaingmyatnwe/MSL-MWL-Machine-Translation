@@ -1,7 +1,7 @@
-# Generating Deletion Noise Parallel Assets...
+# Generating Deletion Noise...
 # python add_noise.py data/mypos.txt --delete_probability 0.1 > data/delete.noisy
 
-# Generating Word-Order Perturbation Parallel Assets...
+# Generating Word-Order Perturbation...
 # python add_noise.py data/mypos.txt --permutation_range 3 > data/wordOrder.noisy
 
 import argparse
@@ -17,7 +17,6 @@ def permute_tokens(tokens, range_limit=3):
     if n < 2:
         return tokens
     
-    # Create a copy to perform local mutations
     shuffled = list(tokens)
     for i in range(n):
         # Pick a random target index within the range limit
