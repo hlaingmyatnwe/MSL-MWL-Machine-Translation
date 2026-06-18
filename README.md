@@ -35,9 +35,9 @@ data/
 │   ├── train.msl
 │   └── train.mwl
 ├── segmentation/
-|   ├── syllable_segment.sh
-|   ├── bpe_segment.sh
-|   └── train_sentencepiece.sh
+│   ├── syllable_segment.sh
+│   ├── bpe_segment.sh
+│   └── train_sentencepiece.sh
 └── add_noise.py
 
 
@@ -133,7 +133,7 @@ bash mbart/msl-mwl/generate-msl-mwl.sh
 1. Apply SentencePiece segmentation:
 
 ```bash
-bash spm_encode.sh
+bash mbart/spm_encode.sh
 ```
 
 2. Preprocess data:
@@ -166,8 +166,10 @@ python data/add_noise.py data/sample/train.mwl --permutation_range 3 > order_noi
 
 ## Additional Experimental Settings
 
+To support reproducibility, executable wrapper scripts for Syllable, BPE, and SentencePiece segmentation are included in this repository.
 The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece). 
 To support the full replication of these baseline settings, we provide the automation wrapper scripts under `data/segmentation/`. 
+
 
 Once you have installed the respective external tools (`sylbreak`, `subword-nmt`, or `sentencepiece`), you can easily execute the preprocessing pipeline using our provided files:
 
@@ -178,9 +180,9 @@ Place the external `[sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak)` scri
 bash data/segmentation/syllable_segment.sh data/sample/train.mwl train.syl.txt
 ```
 
-### 2. Byte-Pair Encoding (BPE) Segmentation (Requires subword-nmt)
-> *Note: This baseline setup trains a Byte-Pair Encoding model on word-segmented data using the external `[subword-nmt](https://github.com/rsennrich/subword-nmt)` library.*
-
+### 2. Byte-Pair Encoding (BPE) Segmentation (Requires [subword-nmt](https://github.com/rsennrich/subword-nmt))
+> *Note: The BPE model is learned from the myPOS corpus using the subword-nmt toolkit and then applied to the MT datasets.*
+> 
 ```bash
 # Usage: bash data/segmentation/bpe_segment.sh <myPOS_corpus> <input_file> <output_file>
 bash data/segmentation/bpe_segment.sh myPos.txt data/sample/train.mwl train.bpe.txt
@@ -195,7 +197,7 @@ bash data/segmentation/train_sentencepiece.sh myPos.txt data/sample/train.mwl tr
 ```
 
 ### 4. Word Segmentation
-> *Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no algorithmic segmentation wrapper script is required for this specific baseline setup.*
+> *Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no additional segmentation script is required.*
 
 ## Acknowledgements
 
