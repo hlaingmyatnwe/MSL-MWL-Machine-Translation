@@ -185,7 +185,7 @@ We are also grateful to Dr. Ye Kyaw Thu for his guidance and support throughout 
 
 - mT5: https://huggingface.co/google/mt5-base
 - mBART-50: https://huggingface.co/facebook/mbart-large-50
-- ASLG-PC12: https://huggingface.co/datasets/aslg
+- **ASLG-PC12 Dataset (Kaggle Mirror):** https://www.kaggle.com/datasets/thedevastator/unlock-the-power-of-english-asl-with-aslg-pc12-c
 - fairseq: https://github.com/facebookresearch/fairseq
 - myPOS Corpus: https://github.com/ye-kyaw-thu/myPOS
 - sylbreak: https://github.com/ye-kyaw-thu/sylbreak
