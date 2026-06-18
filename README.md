@@ -100,8 +100,8 @@ python mt5/eval.py
    
 > The SentencePiece model used in the experiments was trained on the myPOS corpus and is not redistributed in this repository.
 >
-> Users may train their own SentencePiece model or obtain the required resources from the referenced sources.
-
+> Users may train their own SentencePiece model or obtain the [myPOS corpus](https://github.com/ye-kyaw-thu/myPOS).
+> 
 ```bash
 bash mbart/spm_encode.sh
 ```
