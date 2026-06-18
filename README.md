@@ -174,7 +174,8 @@ To support the full replication of these baseline settings, we provide the autom
 Once you have installed the respective external tools (`sylbreak`, `subword-nmt`, or `sentencepiece`), you can easily execute the preprocessing pipeline using our provided files:
 
 ### 1. Syllable Segmentation (Requires Dr. Ye Kyaw Thu's sylbreak.pl)
-Place the external `[sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak)` script in your working directory and execute:
+> Place the external [sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak)  script in your working directory and execute:
+
 ```bash
 # Usage: bash data/segmentation/syllable_segment.sh <input_file> <output_file>
 bash data/segmentation/syllable_segment.sh data/sample/train.mwl train.syl.txt
@@ -188,7 +189,7 @@ bash data/segmentation/syllable_segment.sh data/sample/train.mwl train.syl.txt
 bash data/segmentation/bpe_segment.sh myPos.txt data/sample/train.mwl train.bpe.txt
 ```
 
-### 3. SentencePiece Segmentation (Requires [google/sentencepiece](https://github.com/google/sentencepiec))
+### 3. SentencePiece Segmentation (Requires [google/sentencepiece](https://github.com/google/sentencepiece))
 > *Note: The SentencePiece model is trained on the myPOS corpus and is then used to segment the MT training and test data.*
 > 
 ```bash
@@ -197,7 +198,7 @@ bash data/segmentation/train_sentencepiece.sh myPos.txt data/sample/train.mwl tr
 ```
 
 ### 4. Word Segmentation
-> *Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no additional segmentation script is required.*
+*Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no additional segmentation script is required.*
 
 ## Acknowledgements
 
