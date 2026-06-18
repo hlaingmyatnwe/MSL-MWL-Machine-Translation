@@ -184,6 +184,8 @@ bash data/segmentation/syllable_segment.sh data/sample/train.mwl train.syl.txt
 > *Note: The BPE model is learned from the myPOS corpus using the subword-nmt toolkit and then applied to the MT datasets.*
 > 
 ```bash
+pip install subword-nmt
+
 # Usage: bash data/segmentation/bpe_segment.sh <myPOS_corpus> <input_file> <output_file>
 bash data/segmentation/bpe_segment.sh myPos.txt data/sample/train.mwl train.bpe.txt
 ```
@@ -192,6 +194,8 @@ bash data/segmentation/bpe_segment.sh myPos.txt data/sample/train.mwl train.bpe.
 > *Note: The SentencePiece model is trained on the myPOS corpus and is then used to segment the MT training and test data.*
 > 
 ```bash
+pip install sentencepiece
+
 # Usage: bash data/segmentation/train_sentencepiece.sh <myPOS_corpus> <input_file> <output_file>
 bash data/segmentation/train_sentencepiece.sh myPos.txt data/sample/train.mwl train.spm.txt
 ```
