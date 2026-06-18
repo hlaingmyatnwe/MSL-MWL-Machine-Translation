@@ -172,8 +172,8 @@ To support reproducibility, executable wrapper scripts for Syllable, BPE, and Se
 
 Once you have installed the respective external tools (`sylbreak`, `subword-nmt`, or `sentencepiece`), you can easily execute the preprocessing pipeline using our provided files:
 
-### 1. Syllable Segmentation (Requires Dr. Ye Kyaw Thu's sylbreak.pl)
-> Place the external [sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak)  script in your working directory and execute:
+### 1. Syllable Segmentation (Requires Dr. Ye Kyaw Thu's [sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak))
+> Place the external `sylbreak.pl`  script in your working directory and execute:
 
 ```bash
 # Usage: bash data/segmentation/syllable_segment.sh <input_file> <output_file>
