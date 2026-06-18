@@ -85,8 +85,7 @@ Transfer Learning Model: Fine-tuning initialized from the ASL-English parent che
 
 > The transfer-learning experiments require an external ASL-English parent checkpoint, which is not redistributed in this repository.
 >
-> The parent models were trained using the English–ASL Gloss Parallel Corpus 2012 (ASLG-PC12), which is publicly available at:
-> https://huggingface.co/datasets/aslg
+> *The parent models were trained using the English–ASL Gloss Parallel Corpus 2012 (ASLG-PC12), which is available for replication purposes on Kaggle at:* [ASLG-PC12 Dataset on Kaggle](https://www.kaggle.com/datasets/thedevastator/unlock-the-power-of-english-asl-with-aslg-pc12-c)
 > 
 ```bash
 python mt5/transfer_train.py
