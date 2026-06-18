@@ -166,10 +166,9 @@ python data/add_noise.py data/sample/train.mwl --permutation_range 3 > order_noi
 
 ## Additional Experimental Settings
 
-To support reproducibility, executable wrapper scripts for Syllable, BPE, and SentencePiece segmentation are included in this repository.
-The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece). 
-To support the full replication of these baseline settings, we provide the automation wrapper scripts under `data/segmentation/`. 
+The paper reports additional segmentation experiments using Word, Syllable, BPE, and SentencePiece segmentation.
 
+To support reproducibility, executable wrapper scripts for Syllable, BPE, and SentencePiece segmentation are included under `data/segmentation/`.
 
 Once you have installed the respective external tools (`sylbreak`, `subword-nmt`, or `sentencepiece`), you can easily execute the preprocessing pipeline using our provided files:
 
