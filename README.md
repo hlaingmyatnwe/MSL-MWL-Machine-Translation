@@ -34,6 +34,10 @@ data/
 │   ├── test.mwl
 │   ├── train.msl
 │   └── train.mwl
+├── segmentation/
+|   ├── syllable_segment.sh
+|   ├── bpe_segment.sh
+|   └── train_sentencepiece.sh
 └── add_noise.py
 
 
@@ -162,18 +166,33 @@ python data/add_noise.py data/sample/train.mwl --permutation_range 3 > order_noi
 
 ## Additional Experimental Settings
 
-The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece).
+The paper reports additional segmentation experiments (Word, Syllable, BPE, and SentencePiece). 
+To support the full replication of these baseline settings, we provide the automation wrapper scripts under `data/segmentation/`. 
 
-The segmentation procedures are implemented using existing Myanmar NLP tools and preprocessing scripts available during the project period.
+Once you have installed the respective external tools (`sylbreak`, `subword-nmt`, or `sentencepiece`), you can easily execute the preprocessing pipeline using our provided files:
 
-The primary machine translation training and evaluation pipeline used in the final experiments is provided in this repository.
+### 1. Syllable Segmentation (Requires Dr. Ye Kyaw Thu's sylbreak.pl)
+Place the external `[sylbreak.pl](https://github.com/ye-kyaw-thu/sylbreak)` script in your working directory and execute:
+```bash
+# Usage: bash data/segmentation/syllable_segment.sh <input_file> <output_file>
+bash data/segmentation/syllable_segment.sh data/sample/train.mwl train.syl.txt
 
-Researchers can reproduce the reported results using the provided corpus, training scripts, configuration files, and preprocessing procedures.
+### 2. Byte-Pair Encoding (BPE) Segmentation (Requires subword-nmt)
+> *Note: This baseline setup trains a Byte-Pair Encoding model on word-segmented data using the external `[subword-nmt](https://github.com/rsennrich/subword-nmt)` library.*
 
-The shell scripts contain example local paths used during the experiments.
+```bash
+# Usage: bash data/segmentation/bpe_segment.sh <myPOS_corpus> <input_file> <output_file>
+bash data/segmentation/bpe_segment.sh myPos.txt data/sample/train.mwl train.bpe.txt
 
-Users may need to modify the paths according to their local environment.
+### 3. SentencePiece Segmentation (Requires [google/sentencepiece](https://github.com/google/sentencepiec))
+> *Note: This pipeline trains a SentencePiece BPE model using the target training data to tokenize text into subword units based on vocabulary constraints.*
 
+```bash
+# Usage: bash data/segmentation/train_sentencepiece.sh <myPOS_corpus> <input_file> <output_file>
+bash data/segmentation/train_sentencepiece.sh myPos.txt data/sample/train.mwl train.spm.txt
+
+### 4. Word Segmentation
+> *Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no algorithmic segmentation wrapper script is required for this specific baseline setup.*
 
 ## Acknowledgements
 
