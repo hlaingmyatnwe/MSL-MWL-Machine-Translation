@@ -201,7 +201,7 @@ bash data/segmentation/train_sentencepiece.sh myPos.txt data/sample/train.mwl tr
 ```
 
 ### 4. Word Segmentation
-*Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no additional segmentation script is required.*
+> *Note: The Word Segmentation setting utilizes the gold-standard tokens directly extracted from the manually word-segmented myPOS corpus. Therefore, no additional segmentation script is required.*
 
 ## Acknowledgements
 
